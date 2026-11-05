@@ -12,31 +12,6 @@
 
 ---
 
-## 📁 Repository Structure Plan
-
-```text
-arctic-observable/
-├── README.md                          # Project landing page & quickstart
-├── PROPOSAL.md                        # Managerial pitch & rollout strategy
-├── docs/
-│   ├── architecture_spec.md           # Technical blueprint & schema definitions
-│   └── governance_and_cost.md         # Compliance & budget guardrails
-├── models/
-│   ├── 01_bronze_raw/                 # Schema notes for raw Airtable & GCS uploads
-│   ├── 02_silver_staging/             # SQL views for data cleaning & ML entity tables
-│   │   ├── stg_subtasks.sql
-│   │   └── stg_pdf_entities.sql
-│   └── 03_gold_marts/                 # Joined analytics views for Observable HQ
-│       └── gold_project_intelligence.sql
-├── prompts/                           # LLM prompt templates & engineering logs
-│   └── pdf_ner_prompt.md
-└── scripts/                           # CLI automation deployment tools
-    └── deploy_views.sh
-
-```
-
----
-
 ## ⚙️ Local Development Setup
 #TODO (update)
 ### Prerequisites

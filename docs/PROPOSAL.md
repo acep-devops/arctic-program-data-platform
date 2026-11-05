@@ -69,3 +69,28 @@ flowchart TD
 2. **AI-Powered Entity Extraction:** Replaces manual data entry with automated extraction of researchers, organizations, and location coordinates directly from PDF reports.
 3. **Institutional Privacy & Governance:** Prompts run through Vertex AI under our existing GCP enterprise agreement, ensuring prompts and document data are never used for external model training.
 4. **Developer Efficiency:** All schema transformations (DDL SQL) are tracked in Git, ensuring 100% auditability and repeatability.
+
+---
+
+## 📁 Repository Structure Plan
+
+```text
+arctic-observable/
+├── README.md                          # Project landing page & quickstart
+├── PROPOSAL.md                        # Managerial pitch & rollout strategy
+├── docs/
+│   ├── architecture_spec.md           # Technical blueprint & schema definitions
+│   └── governance_and_cost.md         # Compliance & budget guardrails
+├── models/
+│   ├── 01_bronze_raw/                 # Schema notes for raw Airtable & GCS uploads
+│   ├── 02_silver_staging/             # SQL views for data cleaning & ML entity tables
+│   │   ├── stg_subtasks.sql
+│   │   └── stg_pdf_entities.sql
+│   └── 03_gold_marts/                 # Joined analytics views for Observable HQ
+│       └── gold_project_intelligence.sql
+├── prompts/                           # LLM prompt templates & engineering logs
+│   └── pdf_ner_prompt.md
+└── scripts/                           # CLI automation deployment tools
+    └── deploy_views.sh
+
+```
