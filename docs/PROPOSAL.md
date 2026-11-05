@@ -27,7 +27,7 @@ To deliver rapid value while minimizing technical risk, work will be executed in
 ## 2. High-Level Data Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     subgraph Ingestion ["1. Bronze Layer (Raw)"]
         direction TB
         A1[Airtable CSV] -->|Upload| B1[GCS: acep-arctic-raw]
