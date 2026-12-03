@@ -1,0 +1,1 @@
+Inspect the schema and 10 sample rows of acep-devops-2022.acep-arctic.raw_subtasks using bq. Then draft pipelines/silver/stg_airtable_projects.sql following our Silver Staging Standard (lower_snake_case, SAFE_CAST dates, deduplication) and validate it with bq query --dry_run.

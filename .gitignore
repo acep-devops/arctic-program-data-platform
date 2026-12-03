@@ -1,1 +1,20 @@
-*aloranotes
+*docs/aloranotes
+
+# GCP & Authentication
+application_default_credentials.json
+*-key.json
+.gcp/
+.env
+
+# Python & Environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local MCP Databases (crucial so the agent doesn't leak its memory)
+mcp_servers/*.db
+mcp_servers/*.sqlite
+mcp_servers/local_data/
+
+telemetry.db

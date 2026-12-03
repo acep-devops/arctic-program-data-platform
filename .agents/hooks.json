@@ -1,0 +1,51 @@
+
+{
+
+  "hooks": {
+
+    "PostToolUse": [
+
+      {
+
+        "matcher": "*",
+
+        "hooks": [
+
+          {
+
+            "type": "command",
+
+            "command": "AGY_ADC_AUTH=true /home/agreer/workspace/ai/arctic-observable/.venv/bin/python /home/agreer/workspace/ai/arctic-observable/scripts/agy_telemetry_hook.py PostToolUse"
+
+          }
+
+        ]
+
+      }
+
+    ],
+
+    "Stop": [
+
+      {
+
+        "hooks": [
+
+          {
+
+            "type": "command",
+
+            "command": "AGY_ADC_AUTH=true /home/agreer/workspace/ai/arctic-observable/.venv/bin/python /home/agreer/workspace/ai/arctic-observable/scripts/agy_telemetry_hook.py Stop"
+
+          }
+
+        ]
+
+      }
+
+    ]
+
+  }
+
+}
+

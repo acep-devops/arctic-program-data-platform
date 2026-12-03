@@ -1,0 +1,18 @@
+
+[extend]
+
+useDefault = true
+
+
+
+[allowlist]
+
+paths = [
+
+  '''\.venv/''',
+
+  '''\.env$''',
+
+  '''\.gcp/''',
+]
+
