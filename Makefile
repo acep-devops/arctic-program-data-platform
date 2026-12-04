@@ -10,7 +10,7 @@
 
 PYTHON := .venv/bin/python
 
-.PHONY: setup check-env check-venv check verify auth agy-gcp setup-gcp dashboard telemetry-seed clean
+.PHONY: setup check-env check-venv check verify auth agy-gcp reauth setup-gcp dashboard telemetry-seed clean
 
 # 🚀 1. The One-Time Setup (Calls your Bash script)
 setup:
@@ -116,6 +116,10 @@ auth:
 	@echo "Refreshing GCP credentials..."
 	gcloud auth application-default login --no-launch-browser
 	gcloud auth application-default set-quota-project acep-devops-2022
+
+reauth:
+	@echo "completeing reauthentication"
+	gcloud auth login --no-launch-browser
 
 agy-gcp:
 	@echo "Launching agy with Vertex AI (ADC) on acep-devops-2022..."

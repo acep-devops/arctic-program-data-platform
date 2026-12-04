@@ -1,4 +1,6 @@
-# ARCTIC Data Platform
+# ARCTIC Program Data Platform (Proof of Concept) 
+
+> Prototyping a BigQuery, Vertex AI, MCP, and Streamlit data platform for tracking Alaska Regional Collaboration for Technology Innovation and Commercialization (ARCTIC) activities, partners, locations, and research outputs.
 
 > Supervised AI DataOps platform for modernizing legacy ARCTIC project data, utilizing native BigQuery ML Retrieval-Augmented Generation (RAG) connected to Vertex AI, Model Context Protocol (MCP) server integration, and interactive Streamlit dashboards on Google Cloud Platform.
 

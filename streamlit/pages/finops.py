@@ -11,7 +11,12 @@ from google.cloud import bigquery
 PROJECT_ID = "acep-devops-2022"
 # Standard US multi-region on-demand list rate ($6.25 per TiB = 1024^4 bytes)
 BQ_LIST_RATE_PER_TIB = 6.25
-bq: bigquery.Client = st.session_state["bq_client"]
+@st.cache_resource
+def get_bq_client() -> bigquery.Client:
+    return bigquery.Client(project="acep-devops-2022", location="us-west1")
+
+bq: bigquery.Client = st.session_state.get("bq_client") or get_bq_client()
+st.session_state["bq_client"] = bq
 
 st.title("GCP FinOps")
 st.caption("Complete activity, billing export, and per-query BigQuery cost inspector for `acep-devops-2022`.")
