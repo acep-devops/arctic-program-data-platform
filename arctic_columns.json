@@ -1,0 +1,702 @@
+[
+  {
+    "column_name": "Name", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "1", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "UA Email", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "2", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Subtask", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "3", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Activity summary", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "4", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Complementary projects", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "5", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Activity summary per year", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "6", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Top achievements", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "7", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Training opportunities", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "8", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Defense community partners", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "9", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Built capacity and created change", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "10", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Staff Changes", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "11", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Undergraduate students", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "12", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Master_s students", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "13", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "PhD students", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "14", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Postdoctoral students", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "15", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Future plans", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "16", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Additional info", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "17", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Photos and graphs", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "18", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Created By", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "19", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Academic Publications", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "20", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Press & Blog Posts", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "21", 
+    "table_name": "a2_final_program_reports"
+  }, 
+  {
+    "column_name": "Name", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "1", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "A3 or A4", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "2", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "Research idea narrative", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "3", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "budget request", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "4", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "Feedback on objectives", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "5", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "feedback on research thrusts", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "6", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "Notes", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "7", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "Detailed budget request", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "8", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "detailed - travel", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "9", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "detailed - contractual", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "10", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "detailed - commodities", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "11", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "detailed - student aid", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "12", 
+    "table_name": "a3_and_a4_research_ideas"
+  }, 
+  {
+    "column_name": "Name", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "1", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "UA_Email", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "2", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Grant", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "3", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "A3_Subtask", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "4", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "A4_Subtask", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "5", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Key_Activities", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "6", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Major_Accomplishments", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "7", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Complementary_Activities", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "8", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Stakeholders", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "9", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Defense_Community_Partners", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "10", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Publications", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "11", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Training_Opportunities", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "12", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Undergraduate_Students", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "13", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Masters_Students", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "14", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "PhD_Students", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "15", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Postdoctoral_Students", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "16", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Press_Blogs", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "17", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Photos_Videos", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "18", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Anything_Else", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "19", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Complementary_Projects", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "20", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Travel_and_Any_Presentations", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "21", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Created", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "22", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Last_Modified", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "23", 
+    "table_name": "annual_reports"
+  }, 
+  {
+    "column_name": "Name", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "1", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "State_Region", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "2", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "Borough", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "3", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "School_District", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "4", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "Partner_orgs", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "5", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "Energy_Utility", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "6", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "Programs", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "7", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "Projects_Tasks_Products", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "8", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "Data_Inventory_from_Dataset_Locations_From_Datasets", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "9", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "People", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "10", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "Dataset_Locations_From_Datasets", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "11", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "Last_Modified", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "12", 
+    "table_name": "geographic_location"
+  }, 
+  {
+    "column_name": "Grant name", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "1", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "PI", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "2", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "Grant Status", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "3", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "Projects funded by grant", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "4", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "Funder", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "5", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "AWard #", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "6", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "Projects funded by this grant", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "7", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "Grant start", 
+    "data_type": "DATE", 
+    "is_nullable": "YES", 
+    "ordinal_position": "8", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "Grant end", 
+    "data_type": "DATE", 
+    "is_nullable": "YES", 
+    "ordinal_position": "9", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "Drive link", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "10", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "Grant Acknowledgement language", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "11", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "notes", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "12", 
+    "table_name": "grants"
+  }, 
+  {
+    "column_name": "Name", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "1", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "email address", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "2", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "reporting period", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "3", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Which grant are you reporting for_", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "4", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Task or sub-task", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "5", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "added to annual report", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "6", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Students - STEM", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "7", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Graduate students", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "8", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Students - security clearance", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "9", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "comments - students", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "10", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "veteran status", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "11", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Papers published in Refereed Journals", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "12", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Books published", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "13", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Papers presented in International Conferences _ Symposia copy", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "14", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Number of articles _ chapters", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "15", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Patents Awarded", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "16", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Major Awards", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "17", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Professional Society Involvement", 
+    "data_type": "INT64", 
+    "is_nullable": "YES", 
+    "ordinal_position": "18", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "List any collaborations_partnerships with your projects _optional_", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "19", 
+    "table_name": "onr_reporting"
+  }, 
+  {
+    "column_name": "Note an commercialization_licensing of your projects technology _optional_", 
+    "data_type": "STRING", 
+    "is_nullable": "YES", 
+    "ordinal_position": "20", 
+    "table_name": "onr_reporting"
+  }
+]
