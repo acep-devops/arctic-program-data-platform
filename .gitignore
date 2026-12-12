@@ -18,3 +18,9 @@ mcp_servers/*.sqlite
 mcp_servers/local_data/
 
 telemetry.db
+portal/dist/
+portal/node_modules/
+portal/src/.observablehq/
+telemetry.db
+__pycache__/
+tmp/
